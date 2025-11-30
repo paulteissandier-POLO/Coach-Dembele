@@ -66,4 +66,14 @@ debug_*.py
 # Project specific
 run_stop/
 
+# Documentation files (not for submission)
+README.md
+TEACHER_README.md
 GITHUB_SETUP.md
+AI_FEATURES.md
+PROJECT_DESCRIPTION.md
+
+# Setup scripts with potential secrets
+setup_profile.ps1
+setup_ai.py
+setup_supabase.py
