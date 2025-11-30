@@ -66,3 +66,4 @@ debug_*.py
 # Project specific
 run_stop/
 
+GITHUB_SETUP.md
