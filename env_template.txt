@@ -1,0 +1,16 @@
+# Supabase Configuration
+# Replace with your own Supabase project credentials
+SUPABASE_URL=your-supabase-url-here
+SUPABASE_ANON_KEY=your-supabase-anon-key-here
+
+# OpenAI Configuration (Optional - for AI features)
+OPENAI_API_KEY=your-openai-api-key-here
+
+# Instructions:
+# 1. Copy this file and rename it to .env
+# 2. Replace the placeholder values with your actual credentials
+# 3. Never commit the .env file to version control
+
+
+
+
